@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  
+</head>
+<body>
+<div class="container">
+  <div class="title">
+    <h1>ادارة منتجات اكسيسوارات الهواتف</h1>
+  </div>
+  <div class="product-info">
+    <input type="text" placeholder="اسم المنتج" id="product-name">
+      <input type="text" placeholder="نوع المنتج " id="product-type">
+    <input type="number" placeholder="سعرالمنتج بالجملة" id="product-gros-price" onkeyup="calculatePrice()">
+    <input type="number" placeholder="سعر المنتج بالتجزئة" id="product-detail-price" readonly>
+  </div>
+  <button id="creeat-product-button" class="creeat-product-button" onclick="createProduct()">اضافة</button>
+  <input type="text" class="search-input" placeholder="بحث" id="search input" onkeyup=" searchForProduct()">
+  
+  <h1 id="hero"></h1>
+</div>
+<div class="table-container">
+  <table >
+    <tr>
+      <th>id</th>
+      <th>اسم المنتج</th>
+      <th>نوع المنتج</th>
+      <th>السعر بالجملة</th>
+      <th>السعر بالتجزئة</th>
+      <th>الفائدة لكل منتج</th>
+      <th>تاريح اضافة المنتج</th>
+    </tr>
+    <tbody id="info-table">
+
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

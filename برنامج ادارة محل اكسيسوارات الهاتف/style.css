@@ -1,0 +1,96 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Changa", sans-serif;
+    font-optical-sizing: auto;
+    
+    font-style: normal;
+}
+
+
+.title{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.product-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+input{
+    margin-right: 15px;
+    text-align: center;
+    
+}
+.creeat-product-button{
+    margin-top: 21.44px;
+    margin-bottom: 21.44px;
+    width: 300px;
+    height: 45px;
+    border: none;
+    background-color: rgb(58, 151, 232);
+    color: white;
+    font-size: 25px;
+    border-radius:5px;
+    cursor: pointer;
+}
+.creeat-product-button:hover{
+    border: solid 1px rgb(58, 151, 232);
+    background-color: rgb(255, 255, 255);
+    color:rgb(58, 151, 232);
+    transition: all ease 0.2s;
+
+}
+.search-input{
+    
+    width: 800px;
+    font-size: 18px;
+}
+table{
+    width: 100%;
+    margin-top: 21.44px;
+    text-align: center;
+    
+}
+th, tr, td{
+    border: solid 1px black;
+}
+tr:nth-child(even) {
+  background-color: rgb(76, 166, 245);
+  color: white;
+}
+
+#hero{
+    color: rgb(58, 151, 232);
+}
+.operation{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    flex-direction: row;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+.update-btn, .delete-btn{
+    border: none;
+    cursor: pointer;
+    width: 60px;
+    height: 35px;
+    border-radius: 5px;
+}
+.update-btn{
+    background-color: rgb(58, 151, 232);
+    color: white;
+}
+.delete-btn{
+        background-color: rgb(243, 42, 19);
+    color: white;
+}
